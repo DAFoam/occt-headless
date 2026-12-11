@@ -1,0 +1,2 @@
+include binding.cpp build-occt.sh make-occt-source.sh vendor/OCCT-8.0.1-headless.tar.gz
+include tests/check_iges.py tests/onera_m6.igs

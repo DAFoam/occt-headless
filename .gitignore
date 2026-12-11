@@ -1,0 +1,9 @@
+build/
+dist/
+wheelhouse/
+*.egg-info/
+__pycache__/
+OCP/_native*.so
+OCP/lib/
+OCP/source/
+.DS_Store
